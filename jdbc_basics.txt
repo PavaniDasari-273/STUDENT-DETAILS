@@ -1,0 +1,43 @@
+//JDBC program to do CRUD operation on student table of sb6_db
+JDBC (Java Data Base Connectivity)
+
+// CRUD Operations
+--------------------------
+	1. Create ( insert query)
+	2. Rertieve(Read) (select query) 
+	3. Update (update query)
+	4. Delete (delete query)
+follow the steps
+-------------------
+
+a) download and install 
+   a) xampp ( for MYSQL DB)
+   b) mysql-connector-j.jar ( jdbc driver for mysql)
+java.sql.*;
+
+step1 :
+	Load the driver and get the connection
+	
+step2 :
+	create the statement and prepare the sql statements
+	(
+	1.Statement   ( normal sql query)
+	2.PreparedStatement ( query with dynamic value) 
+	3.CallableState ( stored procedure(pl/sql))
+step3 :
+	execute the sql query
+	{
+		boolean execute() ---> 
+		true if a ResultSet is available (e.g., a SELECT query).
+		
+		int executeUpdate() ---> insert/update/delete query
+		
+		ReslutSet executeQuery() ---> select query
+	}
+step4:
+	display the result
+step 5:
+	close the statement and connection
+	
+	
+	
